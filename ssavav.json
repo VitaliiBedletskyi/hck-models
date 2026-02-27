@@ -1,0 +1,518 @@
+{
+  "modelName": "new_model",
+  "collections": [
+    {
+      "collectionName": "new_table",
+      "type": "object",
+      "glossaryTerms": [
+        {
+          "GUID": "02e3e354-7043-48e1-b87e-4cca440894ce",
+          "glossaryTermId": "24e466c0-1ddb-49ab-ab63-2194d9f55308"
+        }
+      ],
+      "properties": [
+        {
+          "name": "new_column",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "primaryKey": true,
+          "mode": "varchar2",
+          "length": 20,
+          "required": true,
+          "childType": "char",
+          "type": "string",
+          "compositeKey": [
+            "partitionKey",
+            "compositePartitionKey",
+            "compositePrimaryKey",
+            "compositeUniqueKey"
+          ],
+          "partitionKey": false,
+          "compositePartitionKey": false,
+          "GUID": "a6849f79-f0f4-4f6e-8e0a-e9fb1ac311d9",
+          "error": {
+            "enum": false,
+            "enums": false
+          },
+          "enum": [
+            "ddfd",
+            "dfdfdf"
+          ],
+          "glossaryTerms": [
+            {
+              "GUID": "c9214de7-643e-4c56-b1ea-4f035e5a7f1b",
+              "glossaryTermId": "4f8e5577-d462-4972-9a55-8c631b01d1c3"
+            }
+          ],
+          "childRelationships": [
+            "013c9f09-dc1c-4fb6-b633-cfda4133fc93"
+          ]
+        },
+        {
+          "name": "new_column1",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "primaryKey": false,
+          "unique": false,
+          "mode": "varchar2",
+          "length": 20,
+          "subtype": "string",
+          "required": false,
+          "alternateKey": false,
+          "childType": "char",
+          "type": "string",
+          "compositeKey": [
+            "partitionKey",
+            "compositePartitionKey",
+            "compositePrimaryKey",
+            "compositeUniqueKey"
+          ],
+          "partitionKey": false,
+          "compositePartitionKey": false,
+          "compositePrimaryKey": false,
+          "compositeUniqueKey": false,
+          "GUID": "46a10416-23f3-4e90-bbe2-2d058bf41fd6"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "properties": [],
+        "GUID": "b1a8d6e0-981b-48bb-9c7c-22cf5dccfbc2"
+      },
+      "isActivated": true,
+      "additionalProperties": false,
+      "temporary": false,
+      "temporaryType": "global",
+      "sharded": false,
+      "duplicated": false,
+      "immutable": false,
+      "GUID": "e6d78b0b-7d0e-4fee-99cf-dddf2e9a61ef",
+      "bucketId": "a4ffbbc5-5fb3-474e-a965-00c0032474db"
+    },
+    {
+      "collectionName": "new_table1",
+      "type": "object",
+      "properties": [
+        {
+          "name": "new_column",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "primaryKey": false,
+          "unique": false,
+          "mode": "varchar2",
+          "length": 20,
+          "subtype": "string",
+          "required": false,
+          "alternateKey": false,
+          "childType": "char",
+          "type": "string",
+          "compositeKey": [
+            "partitionKey",
+            "compositePartitionKey",
+            "compositePrimaryKey",
+            "compositeUniqueKey"
+          ],
+          "partitionKey": false,
+          "compositePartitionKey": false,
+          "compositePrimaryKey": false,
+          "compositeUniqueKey": false,
+          "GUID": "ff4e1119-2f5f-47dc-882a-b3fca0b40181",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "e6d78b0b-7d0e-4fee-99cf-dddf2e9a61ef",
+          "foreignField": [
+            "e6d78b0b-7d0e-4fee-99cf-dddf2e9a61ef",
+            "a6849f79-f0f4-4f6e-8e0a-e9fb1ac311d9"
+          ],
+          "parentRelationship": "013c9f09-dc1c-4fb6-b633-cfda4133fc93"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "properties": [],
+        "GUID": "3ae33891-d287-4813-a234-33d8caa565cf"
+      },
+      "isActivated": true,
+      "additionalProperties": false,
+      "temporary": false,
+      "temporaryType": "global",
+      "sharded": false,
+      "duplicated": false,
+      "immutable": false,
+      "GUID": "e9804f73-bd21-4a57-9007-1f38ab36a5a1",
+      "bucketId": "a4ffbbc5-5fb3-474e-a965-00c0032474db"
+    }
+  ],
+  "buckets": [
+    {
+      "name": "new_schema",
+      "type": "bucket",
+      "collectionIds": [
+        "e6d78b0b-7d0e-4fee-99cf-dddf2e9a61ef",
+        "e9804f73-bd21-4a57-9007-1f38ab36a5a1"
+      ],
+      "backgroundColor": {
+        "r": 129,
+        "g": 212,
+        "b": 250,
+        "a": 1
+      },
+      "show": true,
+      "isActivated": true,
+      "GUID": "a4ffbbc5-5fb3-474e-a965-00c0032474db",
+      "glossaryTerms": [
+        {
+          "GUID": "22b4e738-6a02-4725-baa7-9872b07781db",
+          "glossaryTermId": "4f8e5577-d462-4972-9a55-8c631b01d1c3"
+        }
+      ]
+    }
+  ],
+  "views": [
+    {
+      "name": "new_view",
+      "type": "object",
+      "properties": [
+        {
+          "GUID": "2a9f490d-60c0-4e21-a129-b5790d1ed11e",
+          "type": "reference",
+          "name": "new_column",
+          "ref": "a6849f79-f0f4-4f6e-8e0a-e9fb1ac311d9",
+          "refType": "collectionReference",
+          "refIdPath": [
+            "e6d78b0b-7d0e-4fee-99cf-dddf2e9a61ef",
+            "a6849f79-f0f4-4f6e-8e0a-e9fb1ac311d9"
+          ],
+          "isActivated": true,
+          "hackoladeMeta": {},
+          "error": {}
+        }
+      ],
+      "isActivated": true,
+      "GUID": "309be35a-1659-437f-8e6c-e24586227432",
+      "pipeline": "[\n    {\n        \"$project\": {}\n    }\n]",
+      "viewOn": "e6d78b0b-7d0e-4fee-99cf-dddf2e9a61ef",
+      "bucketId": "a4ffbbc5-5fb3-474e-a965-00c0032474db",
+      "glossaryTerms": [
+        {
+          "GUID": "66f759d1-e17b-415d-9d99-7a6efd7d2a4a",
+          "glossaryTermId": "4f8e5577-d462-4972-9a55-8c631b01d1c3"
+        }
+      ],
+      "hackoladeMeta": {
+        "validationErrors": {
+          "name": false,
+          "code": false
+        }
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "name": "fk_new_table_new_column_to_new_table1_new_column",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "e6d78b0b-7d0e-4fee-99cf-dddf2e9a61ef",
+          "a6849f79-f0f4-4f6e-8e0a-e9fb1ac311d9"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "e9804f73-bd21-4a57-9007-1f38ab36a5a1",
+          "ff4e1119-2f5f-47dc-882a-b3fca0b40181"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "parentCollection": "e6d78b0b-7d0e-4fee-99cf-dddf2e9a61ef",
+      "childCollection": "e9804f73-bd21-4a57-9007-1f38ab36a5a1",
+      "GUID": "013c9f09-dc1c-4fb6-b633-cfda4133fc93",
+      "glossaryTerms": [
+        {
+          "GUID": "92ee5b84-d4cd-442b-9ed3-568e9b94eb97",
+          "glossaryTermId": "4f8e5577-d462-4972-9a55-8c631b01d1c3"
+        }
+      ],
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "hackoladeStyles": {
+        "GUID": "a722f948-9319-43c0-8304-283c014ea98a",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1540,
+            "y": 1229
+          },
+          {
+            "x": 1565,
+            "y": 1229
+          },
+          {
+            "x": 1565,
+            "y": 1138
+          },
+          {
+            "x": 1417,
+            "y": 1138
+          }
+        ],
+        "sides": [
+          "right",
+          "right"
+        ]
+      }
+    }
+  ],
+  "users": [],
+  "diagramViews": [],
+  "idToNameHashTable": {
+    "a4ffbbc5-5fb3-474e-a965-00c0032474db": "new_schema",
+    "e6d78b0b-7d0e-4fee-99cf-dddf2e9a61ef": "new_table",
+    "a6849f79-f0f4-4f6e-8e0a-e9fb1ac311d9": "new_column",
+    "46a10416-23f3-4e90-bbe2-2d058bf41fd6": "new_column1",
+    "e9804f73-bd21-4a57-9007-1f38ab36a5a1": "new_table1",
+    "ff4e1119-2f5f-47dc-882a-b3fca0b40181": "new_column",
+    "013c9f09-dc1c-4fb6-b633-cfda4133fc93": "fk_new_table_new_column_to_new_table1_new_column",
+    "309be35a-1659-437f-8e6c-e24586227432": "new_view",
+    "2a9f490d-60c0-4e21-a129-b5790d1ed11e": "new_column"
+  },
+  "definitions": {
+    "type": "definitions",
+    "properties": [],
+    "GUID": "62d5e451-6adc-46df-8ad8-9604f8ada4fd"
+  },
+  "polyglotDefinitions": {
+    "type": "polyglotDefinitions",
+    "properties": [],
+    "GUID": "9cde4b37-6879-4325-b844-e8e49b0f2ce7"
+  },
+  "externalDefinitions": {
+    "type": "externalDefinitions",
+    "properties": [],
+    "GUID": "05ebb2c5-9252-4c2b-8c43-78539d1538b3"
+  },
+  "sources": [],
+  "businessGlossaryTerms": [
+    {
+      "GUID": "4f8e5577-d462-4972-9a55-8c631b01d1c3",
+      "glossaryId": "99f9ee9e-ddba-43f0-8ab2-2e4648137b5c",
+      "name": "Dimension Table",
+      "properties": {
+        "01927c23-1d03-77b0-a132-ce21d2c40bb7": "01927c23-1d03-77b0-a132-ce21d2c40bbb",
+        "01927c23-1d03-77b0-a132-ce21d2c40bb8": "Dimension Table",
+        "01927c23-1d03-77b0-a132-ce21d2c40bba": [
+          "Candidate"
+        ],
+        "09a874f3-341a-4c27-81c8-22149a763137": "Data modeling glossary",
+        "debb897c-6ac5-4d96-943b-ed62d7720d7a": "Dimension Table",
+        "e0074916-4d89-4b74-97b9-9f58df6e5dda": "Hackolade",
+        "576d55c4-9ffd-4ddc-8602-4d06fd5696a0": "Glossary",
+        "b841e070-d870-4698-baea-46b3ad5b8326": "Business Term"
+      }
+    },
+    {
+      "GUID": "24e466c0-1ddb-49ab-ab63-2194d9f55308",
+      "glossaryId": "99f9ee9e-ddba-43f0-8ab2-2e4648137b5c",
+      "name": "Fact Table",
+      "properties": {
+        "01927c23-1d03-77b0-a132-ce21d2c40bb7": "01927c23-1d03-77b0-a132-ce21d2c40bcb",
+        "01927c23-1d03-77b0-a132-ce21d2c40bb8": "Fact Table",
+        "01927c23-1d03-77b0-a132-ce21d2c40bba": [
+          "Candidate"
+        ],
+        "09a874f3-341a-4c27-81c8-22149a763137": "Data modeling glossary",
+        "debb897c-6ac5-4d96-943b-ed62d7720d7a": "Fact Table",
+        "e0074916-4d89-4b74-97b9-9f58df6e5dda": "Hackolade",
+        "576d55c4-9ffd-4ddc-8602-4d06fd5696a0": "Glossary",
+        "b841e070-d870-4698-baea-46b3ad5b8326": "Business Term"
+      }
+    }
+  ],
+  "businessGlossaries": [
+    {
+      "GUID": "99f9ee9e-ddba-43f0-8ab2-2e4648137b5c",
+      "name": "Collibra local glossary",
+      "kind": "relativePath",
+      "relativePath": "./Collibra_glossary.csv",
+      "hasHeaders": true,
+      "format": "Custom",
+      "mapping": [
+        {
+          "GUID": "01927c23-1d03-77b0-a132-ce21d2c40bb7",
+          "columnIdentifier": "Asset Id",
+          "displayName": "Identifier",
+          "role": "identifier",
+          "displayType": "text",
+          "position": 0,
+          "isMapped": true
+        },
+        {
+          "GUID": "01927c23-1d03-77b0-a132-ce21d2c40bb8",
+          "columnIdentifier": "Name",
+          "displayName": "Name",
+          "role": "name",
+          "displayType": "text",
+          "position": 1,
+          "isMapped": true
+        },
+        {
+          "GUID": "01927c23-1d03-77b0-a132-ce21d2c40bba",
+          "columnIdentifier": "Status",
+          "displayName": "Status",
+          "isMultipleValue": true,
+          "separator": ";",
+          "displayType": "tag",
+          "position": 2,
+          "isMapped": true
+        },
+        {
+          "GUID": "09a874f3-341a-4c27-81c8-22149a763137",
+          "columnIdentifier": "Domain",
+          "displayName": "Domain",
+          "displayType": "text",
+          "position": 3,
+          "isMapped": true
+        },
+        {
+          "GUID": "debb897c-6ac5-4d96-943b-ed62d7720d7a",
+          "columnIdentifier": "Full Name",
+          "displayName": "Full Name",
+          "isMultipleValue": false,
+          "displayType": "text",
+          "position": 4,
+          "isMapped": false
+        },
+        {
+          "GUID": "e0074916-4d89-4b74-97b9-9f58df6e5dda",
+          "columnIdentifier": "Community",
+          "displayName": "Community",
+          "isMultipleValue": false,
+          "displayType": "text",
+          "position": 5,
+          "isMapped": false
+        },
+        {
+          "GUID": "576d55c4-9ffd-4ddc-8602-4d06fd5696a0",
+          "columnIdentifier": "Domain Type",
+          "displayName": "Domain Type",
+          "isMultipleValue": false,
+          "displayType": "text",
+          "position": 6,
+          "isMapped": false
+        },
+        {
+          "GUID": "b841e070-d870-4698-baea-46b3ad5b8326",
+          "columnIdentifier": "Asset Type",
+          "displayName": "Asset Type",
+          "isMultipleValue": false,
+          "displayType": "text",
+          "position": 7,
+          "isMapped": false
+        }
+      ]
+    }
+  ],
+  "decorativeSymbols": [],
+  "dbVersion": "26ai",
+  "dbVendor": "Oracle",
+  "appTarget": "Oracle",
+  "creationTS": "2026-02-12T10:31:24.284Z",
+  "GUID": "747fcaf0-3ca7-40b0-a25e-49d77f1ac626",
+  "isLineageEnabled": false,
+  "lastModifTS": "2026-02-13T10:58:43.824Z",
+  "persistenceSchemaVersion": "8",
+  "isCreatedByPlugin": true,
+  "pluginInformation": {
+    "pluginName": "Oracle",
+    "pluginVersion": "0.2.49",
+    "pluginEngineVersion": "1.0.0"
+  },
+  "applicationInformation": {
+    "version": "8.9.3"
+  },
+  "hackoladeMeta": {},
+  "settings": {
+    "centralPane": {
+      "dbLevel": {
+        "erd": [
+          {
+            "GUID": "e6d78b0b-7d0e-4fee-99cf-dddf2e9a61ef",
+            "x": 1104,
+            "y": 1104,
+            "width": 313,
+            "height": 68,
+            "color": {}
+          },
+          {
+            "GUID": "e9804f73-bd21-4a57-9007-1f38ab36a5a1",
+            "x": 1297,
+            "y": 1204,
+            "width": 243,
+            "height": 50,
+            "color": {}
+          },
+          {
+            "GUID": "309be35a-1659-437f-8e6c-e24586227432",
+            "x": 1075.1981132075489,
+            "y": 1260.663522012577,
+            "width": 267,
+            "height": 50,
+            "color": {}
+          }
+        ],
+        "erdDefinitions": {
+          "erd": [],
+          "rootPath": [],
+          "entities": [],
+          "decorativeSymbols": []
+        },
+        "buckets": [
+          {
+            "x": 1011.1981132075489,
+            "y": 1040,
+            "GUID": "a4ffbbc5-5fb3-474e-a965-00c0032474db"
+          }
+        ],
+        "collapsedNodes": [],
+        "activeRelationship": "",
+        "activeRelationshipFields": {
+          "childField": [],
+          "parentField": []
+        },
+        "selectedCollections": [],
+        "displayColorPicker": false,
+        "graphView": {
+          "erd": [],
+          "buckets": [],
+          "decorativeSymbols": [],
+          "forceLayout": true,
+          "defaultLinkLength": 300
+        },
+        "diagramViews": [],
+        "decorativeSymbols": [],
+        "nestedCollectionsLayout": "horizontal",
+        "options": [],
+        "relationshipUpdateDisabled": false,
+        "displayOptions": {
+          "hideErdRelationshipsNames": false
+        }
+      },
+      "collectionLevel": {},
+      "changed": false
+    },
+    "dtDiagram": {
+      "collapsedNodes": [],
+      "shouldDistributeCollections": false
+    }
+  }
+}
